@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="lfn">
 <head>
@@ -304,20 +305,15 @@
     }
 
     .result-visual {
-      position: relative;
-      min-height: 520px;
-      display: flex;
-      align-items: end;
-      overflow: hidden;
+      background: var(--navy-900);
       color: white;
-      background:
-        linear-gradient(
-          to top,
-          rgba(3, 16, 29, 0.98) 0%,
-          rgba(3, 16, 29, 0.76) 34%,
-          rgba(3, 16, 29, 0.13) 72%
-        ),
-        url("../images/island.jpg") center / cover no-repeat;
+      min-width: 0;
+    }
+
+    .match-photo {
+      display: block;
+      width: 100%;
+      height: auto;
     }
 
     .result-copy {
@@ -927,7 +923,7 @@
       }
 
       .result-visual {
-        min-height: 480px;
+        min-height: 0;
       }
 
       .result-copy {
@@ -1041,16 +1037,9 @@
 
         <div id="resultas" class="hero-result">
           <article class="result-visual">
+            <img class="match-photo" src="porto-monte-roja.webp" alt="Porto de Elefen ia gania 3–2 contra Monte Roja.">
             <div class="result-copy">
-              <span class="match-tag">Puntos final · 13 desembre</span>
-
-              <div class="result-scoreboard">
-                <span class="hero-team">Porto de Elefen</span>
-
-                <strong class="hero-score">3–2</strong>
-
-                <span class="hero-team">Monte Roja</span>
-              </div>
+              <time class="match-tag" datetime="2026-12-13">13 desembre 2026</time>
 
               <p class="result-summary">Monte Roja ia fa la gol de 2–2 en la minuto 81. Pos oto minutos, Andre Bosal ia fa sua gol du e Porto de Elefen ia gania 3–2.</p>
 
