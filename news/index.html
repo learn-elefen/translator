@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lfn">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -302,7 +303,7 @@
           rgba(3, 16, 29, 0.7) 32%,
           rgba(3, 16, 29, 0.08) 72%
         ),
-        url("../images/president.png") center / cover no-repeat;
+        url("../images/island.jpg") center / cover no-repeat;
     }
 
     .headline-copy {
@@ -737,7 +738,7 @@
         Loca ueb ofisial de la Republica de Gavári
       </span>
 
-      <nav class="utility-links" aria-label="Utility navigation">
+      <nav class="utility-links" aria-label="Naviga ajuntada">
         <a href="../#about">Sur Gavári</a>
         <a href="./">Novas</a>
         <a href="../sports/">Sportes</a>
@@ -751,13 +752,13 @@
         <div class="brand">
           <div class="seal">
             <img
-              src="../images/seal.png"
-              alt="Sela ofisial de Gavári"
+              src="../images/Seal1.png"
+              alt="Selo ofisial de Gavári"
             >
           </div>
 
           <div class="brand-copy">
-            <h1>Republica de Gavári</h1>
+            <h1>La Republica de Gavári</h1>
             <p>La loca ueb ofisial de la nasion de Gavári.</p>
           </div>
         </div>
@@ -765,8 +766,8 @@
         <span class="domain">GAVARI.ORG</span>
       </div>
 
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="../">Home</a>
+      <nav class="main-nav" aria-label="Naviga xef">
+        <a href="../">Paje prima</a>
         <a class="active" href="./">Novas</a>
         <a href="../sports/">Sportes</a>
         <a href="../weather/">Clima</a>
@@ -775,44 +776,45 @@
     </header>
 
     <main>
-      <section class="news-hero">
+      <section class="news-hero" id="tota">
         <div class="news-masthead">
           <div>
-            <p>Servisio nasional de novas</p>
+            <p>Servi nasional de novas</p>
             <h2>Novas</h2>
           </div>
 
-          <span class="news-date">3 agosto 2026</span>
+          <time class="news-date" datetime="2026-12-13">Soldi, 13 desembre 2026</time>
         </div>
 
-        <nav class="category-nav" aria-label="News categories">
-          <a class="selected" href="#">Tota</a>
-          <a href="#">Nasion</a>
-          <a href="#">Local</a>
-          <a href="#">Governo</a>
-          <a href="#">Economia</a>
-          <a href="#">Ambiente</a>
-          <a href="#">Cultura</a>
+        <nav class="category-nav" aria-label="Categorias de novas">
+          <a class="selected" href="#tota">Tota</a>
+          <a href="#naveta">Nasion</a>
+          <a href="#mercato">Local</a>
+          <a href="#naveta">Governa</a>
+          <a href="#mercato">Economia</a>
+          <a href="#avias">Ambiente</a>
+          <a href="#biblioteca">Cultur</a>
           <a href="../sports/">Sportes</a>
         </nav>
 
         <div class="headline-layout">
-          <article class="headline-story">
+          <article class="headline-story" id="naveta">
             <div class="headline-copy">
               <span class="story-label">Nova Xef</span>
 
               <h3>
-                La governa de Gavári anunsia conserveria maral nova
+                Un viaja nova de naveta a cada soldi
               </h3>
 
               <p class="headline-summary">
-                La nova conserveria va proteje un rejion grande de la mar,
-                sua animales e sua plantas, e va limita activias cual pote
-                dana la ambiente.
+                La governa ia publici un orario nova per la naveta entre Site de Gavári
+                e Costa Orin. Comensante a 20 desembre, la naveta va parti
+                ance a la ora 16:00 de Site de Gavári cada soldi. La pasajores
+                va ave plu tempo per visita la site ante reveni a Costa Orin.
               </p>
 
               <p class="headline-meta">
-                Par Nova Sportal · 3 agosto 2026
+                Par la servi de novas · 13 desembre 2026
               </p>
             </div>
           </article>
@@ -822,35 +824,35 @@
 
             <div class="story-list">
               <article class="side-story">
-                <span class="side-story-category">Local</span>
-                <h4>
-                  La porto de Site de Gavári va ave un terminal nova.
-                </h4>
-                <time datetime="2026-08-03">3 agosto 2026</time>
-              </article>
-
-              <article class="side-story">
                 <span class="side-story-category">Economia</span>
                 <h4>
-                  La governo presenta un plan per aumenta turismo.
+                  <a href="#mercato">La mercato de la porto va resta abrida asta 14:00 cada soldi.</a>
                 </h4>
-                <time datetime="2026-08-03">3 agosto 2026</time>
+                <time datetime="2026-12-13">13 desembre 2026</time>
               </article>
 
               <article class="side-story">
-                <span class="side-story-category">Educa</span>
+                <span class="side-story-category">Cultur</span>
                 <h4>
-                  La scolas comensa prepara per la anio nova.
+                  <a href="#biblioteca">La biblioteca prepara un esibi de fotos vea.</a>
                 </h4>
-                <time datetime="2026-08-03">3 agosto 2026</time>
+                <time datetime="2026-12-13">13 desembre 2026</time>
+              </article>
+
+              <article class="side-story">
+                <span class="side-story-category">Ambiente</span>
+                <h4>
+                  <a href="#avias">Un grupo ia conta 120 avias de mar prosima a la costa.</a>
+                </h4>
+                <time datetime="2026-12-13">13 desembre 2026</time>
               </article>
 
               <article class="side-story">
                 <span class="side-story-category">Sportes</span>
                 <h4>
-                  Porto de Elefen ia gania la jua prima de La Liga.
+                  <a href="#sportes">Bosal ia fa la gol de 3–2 en la minuto 89.</a>
                 </h4>
-                <time datetime="2026-08-02">2 agosto 2026</time>
+                <time datetime="2026-12-13">13 desembre 2026</time>
               </article>
             </div>
           </aside>
@@ -862,97 +864,65 @@
           <div class="panel-header">
             <div>
               <p>Reportas nova</p>
-              <h3>La plu resente</h3>
+              <h3>La plu nova</h3>
             </div>
           </div>
 
           <div class="article-grid">
-            <article class="article-card">
+            <article class="article-card" id="mercato">
               <div class="article-image">
-                <img
-                  src="../images/island.jpg"
-                  alt="Costa de Gavári"
-                >
+                <img src="../images/island.jpg" alt="Costa de Gavári">
               </div>
 
-              <p class="article-category">Nova Xef</p>
+              <p class="article-category">Economia</p>
 
-              <h4>
-                Nova areas va es protejeda prosima a la costa.
-              </h4>
+              <h4>La mercato de la porto va resta abrida plu tarda</h4>
 
-              <p>
-                La plan va proteje la vive maral e manteni la costa
-                per jeneras futura.
-              </p>
+              <p>En desembre, la mercato va resta abrida asta la ora 14:00 cada soldi. La vendores va vende pex fresca, frutas e pan. Esta va dona plu tempo a la familias per compra lor comeda.</p>
 
-              <time datetime="2026-08-03">3 agosto 2026</time>
+              <time datetime="2026-12-13">13 desembre 2026</time>
             </article>
 
-            <article class="article-card">
+            <article class="article-card" id="biblioteca">
               <div class="article-image">
-                <img
-                  src="../images/island.jpg"
-                  alt="Vista de Gavári"
-                >
+                <img src="../images/island.jpg" alt="Vista de Gavári">
               </div>
 
-              <p class="article-category">Nasion</p>
+              <p class="article-category">Cultur</p>
 
-              <h4>
-                Gavári prepara eventos per la feste nasional.
-              </h4>
+              <h4>La biblioteca va esibi fotos vea de Gavári</h4>
 
-              <p>
-                Comunias tra la pais va organisa musica, comedas e
-                activias per familias.
-              </p>
+              <p>La biblioteca publica va esibi 30 fotos de la porto e la stradas de Site de Gavári, fada entre 1960 e 1990. La esibi va es abrida de 14 a 23 desembre. On pote entra sin custa.</p>
 
-              <time datetime="2026-08-03">3 agosto 2026</time>
+              <time datetime="2026-12-13">13 desembre 2026</time>
             </article>
 
-            <article class="article-card">
+            <article class="article-card" id="avias">
               <div class="article-image">
-                <img
-                  src="../images/island.jpg"
-                  alt="Porto de Gavári"
-                >
+                <img src="../images/island.jpg" alt="Costa de Gavári">
               </div>
 
-              <p class="article-category">Local</p>
+              <p class="article-category">Ambiente</p>
 
-              <h4>
-                On va ave obras nova esta semana a la porto.
-              </h4>
+              <h4>On ia conta 120 avias de mar prosima a la costa</h4>
 
-              <p>
-                La obras va boni la area usada par barcos, vendores
-                e visitores.
-              </p>
+              <p>Un grupo de persones ia conta la avias esta fini de semana. La grupo va repeti la conta en janero per compara la numeros e studia la avias ci abita prosima a la costa.</p>
 
-              <time datetime="2026-08-03">3 agosto 2026</time>
+              <time datetime="2026-12-13">13 desembre 2026</time>
             </article>
 
-            <article class="article-card">
+            <article class="article-card" id="sportes">
               <div class="article-image">
-                <img
-                  src="../images/island.jpg"
-                  alt="Paisaje de Gavári"
-                >
+                <img src="../sports/porto-monte-roja.webp" alt="Porto de Elefen ia gania 3–2 contra Monte Roja">
               </div>
 
-              <p class="article-category">Turismo</p>
+              <p class="article-category">Sportes</p>
 
-              <h4>
-                Plu visitores ariva a Gavári esta anio.
-              </h4>
+              <h4><a href="../sports/#resoma">Bosal deside la jua en la minuto 89</a></h4>
 
-              <p>
-                La plaias, montanias e forestas continua atrae persones
-                de la mundo intera.
-              </p>
+              <p>Porto de Elefen ia gania 3–2 contra Monte Roja. Andre Bosal ia fa sua gol du en la minuto 89. El ave aora 16 goles en esta saison.</p>
 
-              <time datetime="2026-08-03">3 agosto 2026</time>
+              <time datetime="2026-12-13">13 desembre 2026</time>
             </article>
           </div>
         </div>
@@ -962,23 +932,23 @@
             <p class="announcement-label">Anunsia ofisial</p>
 
             <h3>
-              Informa sur la nova conserveria maral
+              Orario nova de la naveta
             </h3>
 
             <p>
-              La governo va publica mapas, regulas e informa plu completa
-              sur la area protejeda.
+              La naveta va parti de Site de Gavári a 16:00 cada soldi,
+              comensante a 20 desembre. La otra partis va resta como ante.
             </p>
 
-            <a href="#">
-              Leje la anunsia
+            <a href="#naveta">
+              Leje la nova
             </a>
           </section>
 
           <section class="panel">
             <div class="panel-header">
               <div>
-                <p>Actualisas</p>
+                <p>Novas de oji</p>
                 <h3>Aora</h3>
               </div>
             </div>
@@ -987,28 +957,28 @@
               <article class="latest-item">
                 <span class="latest-time">08:30</span>
                 <h4>
-                  La clima resta calda e solosa oji.
+                  On ia conta 120 avias de mar prosima a la costa.
                 </h4>
               </article>
 
               <article class="latest-item">
                 <span class="latest-time">07:45</span>
                 <h4>
-                  La governo confirma la anunsia maral.
+                  La governa ia publici la orario nova de la naveta.
                 </h4>
               </article>
 
               <article class="latest-item">
                 <span class="latest-time">06:55</span>
                 <h4>
-                  La porto continua sua servis normal.
+                  La mercato de la porto va resta abrida plu tarda.
                 </h4>
               </article>
 
               <article class="latest-item">
                 <span class="latest-time">06:10</span>
                 <h4>
-                  Nova Sportal publica la resultas de La Liga.
+                  La biblioteca prepara la esibi de fotos vea.
                 </h4>
               </article>
             </div>
@@ -1018,18 +988,18 @@
             <h3>Resoma de novas</h3>
 
             <p>
-              Resivi la titulos principal de Gavári par posta eletronica.
+              Reseta la titulos xef de Gavári par eposta.
             </p>
 
             <form class="newsletter-form">
               <input
                 type="email"
                 placeholder="Tua adirije de eposta"
-                aria-label="Email address"
+                aria-label="Adirije de eposta"
               >
 
               <button type="button">
-                Suscrive
+                Enscrive te
               </button>
             </form>
           </section>
@@ -1044,7 +1014,7 @@
         </span>
 
         <nav class="footer-links">
-          <a href="../">Home</a>
+          <a href="../">Paje prima</a>
           <a href="./">Novas</a>
           <a href="../sports/">Sportes</a>
           <a href="../weather/">Clima</a>
