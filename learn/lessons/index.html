@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071a2f">
+<title>Aprende Elefen · Republica de Gavári</title>
+<style>
+:root{--ink:#18283e;--muted:#65758a;--line:#dce3eb;--paper:#fff;--bg:#f5f7fa;--green:#238352;--green-dark:#17663e;--gold:#b9871b;--blue:#2462a6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.56}button:focus-visible,a:focus-visible{outline:3px solid #2563eb;outline-offset:4px}header{background:white;border-bottom:1px solid var(--line)}.top{max-width:760px;margin:auto;display:flex;align-items:center;gap:13px;padding:19px 20px}.logo{width:62px;height:62px;flex:none;position:relative;overflow:hidden;border-radius:14px;display:grid;place-items:center;box-shadow:0 2px 5px #15283b28}.brand{flex:1;min-width:0}.brand h1{font-size:20px;line-height:1.2;margin:0}.brand small{display:block;font-size:12px;color:var(--muted);line-height:1.4}.xp{white-space:nowrap;font-weight:800;color:var(--gold);font-size:15px}.wrap{max-width:700px;margin:30px auto;padding:0 16px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 8px 24px #162b4910}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}.hero{border-radius:16px;background:#183956;color:white;padding:23px;margin:12px 0 20px;position:relative;overflow:hidden}.hero h2{font-size:34px;margin:0 0 4px;line-height:1.15}.hero p{margin:0;color:#e4eef7}.hero small{display:block;margin-top:14px;color:#c8d9e8}.hero:after{content:'';position:absolute;right:-55px;bottom:-95px;width:210px;height:210px;border:30px solid #ffffff0c;border-radius:50%;pointer-events:none}h2,h3,p{margin-top:0}h3{font-size:17px;margin-bottom:10px}.vocab{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-bottom:20px}.vocab div{display:flex;flex-direction:column;padding:10px 0;border-bottom:1px solid var(--line)}.vocab b{font-size:15px}.vocab span{font-size:13px;color:var(--muted)}.tip{background:#f0f5fa;padding:15px;border-radius:12px;margin:16px 0;font-size:14px}.btn{display:block;width:100%;border:0;border-radius:13px;background:var(--green);color:#fff;font-weight:750;padding:15px 16px;box-shadow:0 3px 0 var(--green-dark);min-height:52px}.btn:hover:not(:disabled){background:var(--green-dark)}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:none;margin-top:12px}.secondary:hover:not(:disabled){background:#f0f5fa}.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);font-weight:650}.progress{height:12px;background:#e8edf2;border-radius:20px;overflow:hidden;margin:12px 0 26px}.bar{height:100%;background:#36a86c;border-radius:20px;transition:width .25s ease}.question{font-size:20px;margin-bottom:14px}.prompt{font-size:24px;font-weight:700;white-space:pre-line;background:#f3f6f9;padding:24px 16px;border-radius:14px;text-align:center;margin-bottom:21px}.options{display:grid;gap:11px}.option{width:100%;text-align:left;display:flex;align-items:center;gap:13px;border:2px solid var(--line);border-radius:13px;padding:14px;background:#fff;color:var(--ink);font-weight:600;min-height:57px}.option:hover:not(:disabled){border-color:#9db7d5}.option.selected{border-color:var(--blue);background:#edf5ff}.option.right{border-color:var(--green);background:#eaf7ef}.option.wrong{border-color:#c44343;background:#fff0f0}.option:disabled{opacity:1}.num{width:27px;height:27px;display:grid;place-items:center;font-size:12px;color:var(--muted);border:1px solid #cbd5df;border-radius:7px;flex:none}.mark{margin-left:auto;font-weight:800}.feedback{min-height:0;margin:20px 0}.feedback:not(:empty){padding:14px;background:#edf8f1;border-radius:12px;color:#185f39}.feedback.bad{background:#fff0ee;color:#a33131}.feedback p{margin:5px 0 0;font-size:14px}.results{text-align:center}.trophy{font-size:49px;margin-bottom:8px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.stat{border:1px solid var(--line);border-radius:14px;padding:16px 5px}.stat strong{display:block;font-size:25px}.stat span{color:var(--muted);font-size:12px}.review{text-align:left;margin:22px 0}.review article{background:#f3f6f9;border-radius:10px;padding:12px;margin-top:9px;font-size:14px}.review article p{margin:4px 0}.status{color:var(--muted);font-size:13px;margin:0 0 18px}.back{border:0;background:none;color:var(--muted);padding:8px 0;margin-bottom:10px;font-size:14px}.footer{text-align:center;font-size:12px;color:var(--muted);padding:22px 12px 30px}.footer p{margin:3px}.footer a{color:var(--blue)}.motto{font-weight:700;letter-spacing:.3px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:480px){.wrap{margin:16px auto;padding:0 11px}.card{padding:19px;border-radius:17px}.top{padding:15px 13px;gap:10px}.logo{width:50px;height:50px}.brand h1{font-size:18px}.brand small{font-size:11px}.xp{font-size:13px}.prompt{font-size:22px}.vocab{gap:0 12px}.hero h2{font-size:29px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.units{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}.unit-tab{display:flex;align-items:center;gap:9px;text-align:left;padding:12px;border:1px solid var(--line);border-radius:14px;background:white;color:var(--ink);min-width:0}.unit-tab.active{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green);background:#f1faf5}.unit-num{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:#e7edf3;color:var(--muted);font-weight:800}.unit-tab.active .unit-num{background:var(--green);color:white}.unit-tab small{display:block;font-size:10px;letter-spacing:.8px;font-weight:800;color:var(--muted)}.unit-tab b{display:block;font-size:15px;line-height:1.3}.unit-score{margin-left:auto;font-weight:750;color:var(--green);font-size:12px}.word-answer,.word-bank{display:flex;gap:9px;flex-wrap:wrap;padding:12px;align-items:center}.word-answer{min-height:80px;border:2px dashed var(--line);border-radius:13px;margin-bottom:12px}.word-answer .status{margin:0}.word-bank{padding:3px 0 12px}.tile{border:1px solid var(--line);border-bottom:3px solid #cbd5df;border-radius:10px;padding:10px 15px;background:white;color:var(--ink);font-weight:650}.tile:hover:not(:disabled){border-color:var(--blue)}.tile:disabled{opacity:.45}.word-answer .tile:disabled{opacity:1}.typed{width:100%;padding:15px;border-radius:12px;border:2px solid var(--line);color:var(--ink);background:white}.typed:focus{outline:2px solid var(--blue);outline-offset:2px}@media(max-width:600px){.units{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.unit-tab{padding:10px 7px;gap:6px}.unit-num{width:25px;height:25px}.unit-tab b{font-size:14px}.unit-score{font-size:11px}}
+
+/* Gavári site branding — course behavior and lesson data unchanged. */
+:root{--blue:#176b9d;--green:#247b5c;--green-dark:#196146}
+body{background:#071a2f;background:linear-gradient(rgba(3,16,29,.75),rgba(3,16,29,.96)),url('/images/island.jpg') center top/cover fixed no-repeat,#071a2f;min-height:100vh}
+.gav-header{background:transparent;border:0;color:#fff}
+.gav-shell{width:min(100%,1180px);margin:0 auto;padding:0 18px}
+.gav-utility{background:rgba(1,9,18,.96);border-bottom:1px solid #ffffff17;color:#d7e4ef;font-size:.76rem}
+.gav-utility .gav-shell{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:15px}
+.gav-utility span:before{content:'';display:inline-block;width:7px;height:7px;margin-right:9px;border-radius:50%;background:#d8ad52;box-shadow:0 0 0 4px #d8ad5224}
+.gav-header a{text-decoration:none;color:inherit}
+.top{max-width:none;padding:24px 3px 22px;gap:16px}
+.logo{width:100px;height:100px;border-radius:50%;background:transparent;box-shadow:0 12px 30px #0005}
+.logo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.brand h1{font:700 clamp(1.75rem,4vw,2.55rem)/1.02 Georgia,'Times New Roman',serif;letter-spacing:.01em}
+.brand small{color:#d5e1eb;font-size:.92rem;margin-top:7px}
+.gav-domain{padding:10px 14px;border:1px solid #ffffff38;border-radius:999px;background:#ffffff14;font-size:.77rem;font-weight:800;letter-spacing:.08em}
+.gav-nav{display:flex;gap:5px;padding:6px;overflow-x:auto;border-radius:15px;background:rgba(255,255,255,.98);box-shadow:0 12px 34px #0003}
+.gav-nav a{flex:0 0 auto;min-width:108px;padding:13px 17px;border-radius:10px;text-align:center;color:#35475a;font-size:.86rem;font-weight:800;white-space:nowrap}
+.gav-nav a:hover{color:#176b9d;background:#edf5fa}
+.gav-nav a.active{color:white;background:#0c2946}
+.gav-course{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px;color:#e0edf7;font-size:.88rem;font-weight:700}
+.gav-course a{color:inherit;text-decoration:none}.gav-course a:hover{text-decoration:underline}
+.gav-course .xp{color:#f3dfab;background:#ffffff14;border:1px solid #ffffff25;border-radius:999px;padding:7px 12px}
+.hero{background:linear-gradient(120deg,#071a2f,#0c2946 75%,#176b9d)}
+.footer{color:#c3d2df;max-width:760px;margin:auto}.footer a{color:#f3dfab}
+@media(max-width:700px){.gav-domain,.gav-utility a{display:none}.logo{width:66px;height:66px}.gav-nav a{min-width:98px}.top{gap:12px}.gav-shell{padding:0 12px}}
+@media(max-width:480px){.brand h1{font-size:1.65rem}.wrap{margin-top:18px}.top{padding:18px 0}}
+</style>
+</head>
+<body>
+<header class="gav-header">
+  <div class="gav-utility"><div class="gav-shell"><span>Loca ueb ofisial de la Republica de Gavári</span><a href="/#about">Sur Gavári</a></div></div>
+  <div class="gav-shell">
+    <div class="top">
+      <a class="logo" href="/" aria-label="Paje prima"><img src="/images/Seal1.png" alt="Selo ofisial de Gavári"></a>
+      <div class="brand"><h1 lang="lfn">La Republica de Gavári</h1><small lang="lfn">Aprende Elefen</small></div>
+      <span class="gav-domain">GAVARI.ORG</span>
+    </div>
+    <nav class="gav-nav" aria-label="Site navigation"><a href="/">Paje prima</a><a href="/news/">Novas</a><a href="/sports/">Sportes</a><a href="/weather/">Clima</a><a class="active" href="/learn/">Aprende Elefen</a></nav>
+  </div>
+</header>
+<main class="wrap"><div class="gav-course"><a href="/learn/">← Aprende Elefen</a><div class="xp" id="xp">⚡ 0 XP</div></div><nav id="units" class="units" aria-label="Course units"></nav><section class="card" id="app"></section></main>
+<footer class="footer"><p class="motto" lang="lfn">Un lingua. Un comunia. Un mundo.</p><p lang="lfn">La Republica de Gavári · <a href="/learn/">Aprende Elefen</a></p><p>Language reference: <a href="https://elefen.org/salon/lingua/viajores/engles.html" target="_blank" rel="noopener">Elefen for Travellers</a> · <a href="https://elefen.org/salon/lingua/vocabulo_fundal/verbos.html" target="_blank" rel="noopener">Basic verbs</a> · <a href="https://elefen.org/salon/gramatica/en/" target="_blank" rel="noopener">Grammar</a></p><p>Vocabulary reference: George Boeree, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; exercises and presentation adapted for this course.</p></footer>
+<script>
+'use strict';
+// Add future lessons by extending the lesson data and navigation.
+const vocab1=[['Alo!','Hello!'],['Bon matina!','Good morning!'],['Bon dia!','Good day / afternoon!'],['Bon sera!','Good evening!'],['Bon note!','Good night!'],['Como lo vade?','How are you?'],['Me vade bon.','I’m doing well.'],['Grasias!','Thank you!'],['E tu?','And you?'],['Cual es tua nom?','What is your name?'],['Mea nom es…','My name is…'],['Encantada!','Nice to meet you!'],['Asta plu tarda!','See you later!'],['Adio!','Goodbye!']];
+const questions1=[
+ {task:'Translate into Elefen',prompt:'Good morning!',options:['Bon matina!','Bon sera!','Bon note!'],correct:0,note:'Matina means morning.'},
+ {task:'Translate into English',prompt:'Como lo vade?',options:['What’s your name?','How are you?','Where are you?'],correct:1,note:'This is a common way to ask how someone is doing.'},
+ {task:'Choose the appropriate response',prompt:'Como lo vade?',options:['Adio!','Mea nom es Adam.','Me vade bon, grasias.'],correct:2,note:'Me vade bon means I’m doing well.'},
+ {task:'Translate into Elefen',prompt:'What is your name?',options:['Cual es mea nom?','Cual es tua nom?','Como lo vade?'],correct:1,note:'Tua means your, while mea means my.'},
+ {task:'Translate into English',prompt:'Encantada!',options:['Nice to meet you!','Good evening!','Thank you!'],correct:0,note:'Encantada is used when meeting someone.'},
+ {task:'Translate into Elefen',prompt:'See you later!',options:['Bon matina!','Asta plu tarda!','Me vade bon.'],correct:1,note:'Asta plu tarda is a farewell.'},
+ {task:'Translate into English',prompt:'Mea nom es Maria.',options:['Your name is Maria.','I know Maria.','My name is Maria.'],correct:2,note:'Mea nom es… means My name is…'},
+ {task:'Choose the appropriate response',prompt:'Me vade bon, grasias. E tu?',options:['Ance me vade bon.','Cual es tua nom?','Bon note!'],correct:0,note:'Ance means also or too.'},
+ {task:'Translate into Elefen',prompt:'Good evening!',options:['Bon dia!','Bon note!','Bon sera!'],correct:2,note:'Sera means evening.'},
+ {task:'Translate into English',prompt:'Adio!',options:['Please!','Goodbye!','Welcome!'],correct:1,note:'Adio is a farewell.'}
+];
+const vocab2=[['Me','I / me'],['Tu','You (one person)'],['El','He / she / him / her'],['Lo','It'],['Nos','We / us'],['Vos','You (more than one person)'],['Los','They / them'],['Es','To be'],['Ave','To have'],['Parla','To speak'],['Come','To eat'],['Bevi','To drink'],['Vive','To live'],['Labora','To work'],['Aprende','To learn'],['Acua','Water'],['Un ami','A friend'],['Un libro','A book']];
+const questions2=[
+ {task:'Translate into Elefen',prompt:'We speak Elefen.',options:['Los parla elefen.','Nos parla elefen.','Vos parla elefen.'],correct:1,note:'Nos means we or us.'},
+ {task:'Translate into English',prompt:'El bevi acua.',options:['He / she drinks water.','They drink water.','I drink water.'],correct:0,note:'El is used for a person, regardless of gender.'},
+ {task:'Complete the sentence',prompt:'___ labora. (They work.)',options:['Nos','Vos','Los'],correct:2,note:'Los means they or them.'},
+ {task:'Translate into Elefen',prompt:'You all eat.',options:['Tu come.','Vos come.','Nos come.'],correct:1,note:'Vos is plural you; tu is singular you.'},
+ {task:'Translate into English',prompt:'Me aprende elefen.',options:['I teach Elefen.','I speak Elefen.','I learn Elefen.'],correct:2,note:'Aprende means to learn.'},
+ {task:'Select the correct pronoun',prompt:'It',options:['Lo','El','Los'],correct:0,note:'Lo is the singular pronoun for things.'},
+ {task:'Translate into Elefen',prompt:'I have a book.',options:['Me es un libro.','Me ave un libro.','Me come un libro.'],correct:1,note:'Ave means to have; un libro means a book.'},
+ {task:'Translate into English',prompt:'Tu vive.',options:['We live.','You work.','You live.'],correct:2,note:'Vive means to live.'},
+ {task:'Build the sentence in Elefen',type:'build',prompt:'They drink water.',options:['acua','nos','bevi','los'],answer:'Los bevi acua',note:'Use subject + verb + object.'},
+ {task:'Build the sentence in Elefen',type:'build',prompt:'You (one person) speak Elefen.',options:['parla','vos','elefen','tu'],answer:'Tu parla elefen',note:'Tu is singular you.'},
+ {task:'Translate into English',prompt:'Nos es amis.',options:['They are friends.','We are friends.','We have friends.'],correct:1,note:'Es means am, is or are. Amis is the plural of ami.'},
+ {task:'Build the sentence in Elefen',type:'build',prompt:'She has a friend.',options:['un','lo','ami','ave','el'],answer:'El ave un ami',note:'El can mean he or she.'},
+ {task:'Type the translation in Elefen',type:'type',prompt:'I work.',answer:'Me labora',note:'Labora is unchanged for every person.'},
+ {task:'Type the translation in Elefen',type:'type',prompt:'We eat.',answer:'Nos come',note:'Nos means we; come means eat.'},
+ {task:'Type the translation in Elefen',type:'type',prompt:'They learn Elefen.',answer:'Los aprende elefen',note:'The verb stays the same for singular and plural subjects.'}
+];
+const vocab3=[["Mea","My"],["Tua","Your (one person)"],["Sua","His / her / its / their"],["Nosa","Our"],["Vosa","Your (more than one person)"],["Lor","Their (optional alternative to sua)"],["Casa","House / home"],["Auto","Car"],["Libro","Book"],["Telefon","Telephone / phone"],["Familia","Family"],["Madre","Mother"],["Padre","Father"],["Frate","Brother"],["Sore","Sister"],["Ami","Friend"],["Can","Dog"],["Gato","Cat"],["Ama","To love"],["Conose","To know (a person or place)"]];
+const questions3=[
+  {
+    "task": "Translate into Elefen",
+    "prompt": "Our family",
+    "options": [
+      "Mea familia",
+      "Nosa familia",
+      "Vosa familia"
+    ],
+    "correct": 1,
+    "note": "Nosa means our."
+  },
+  {
+    "task": "Translate into English",
+    "prompt": "El ama sua madre.",
+    "options": [
+      "I love my mother.",
+      "They love our mother.",
+      "He / she loves his / her mother."
+    ],
+    "correct": 2,
+    "note": "Sua can mean his or her."
+  },
+  {
+    "task": "Translate into Elefen",
+    "prompt": "My brother speaks Elefen.",
+    "options": [
+      "Mea frate parla elefen.",
+      "Tua frate parla elefen.",
+      "Nosa frate parla elefen."
+    ],
+    "correct": 0,
+    "note": "Mea means my; frate means brother."
+  },
+  {
+    "task": "Translate into English",
+    "prompt": "Vos ave vosa libros.",
+    "options": [
+      "We have our books.",
+      "You all have your books.",
+      "They have their books."
+    ],
+    "correct": 1,
+    "note": "Vosa is the possessive for plural you. The noun libros is plural."
+  },
+  {
+    "task": "Translate into English",
+    "prompt": "Tua sore labora.",
+    "options": [
+      "My sister works.",
+      "Your brother works.",
+      "Your sister works."
+    ],
+    "correct": 2,
+    "note": "Tua means your; sore means sister."
+  },
+  {
+    "task": "Complete the phrase",
+    "prompt": "___ auto (Their car)",
+    "options": [
+      "Lor",
+      "Mea",
+      "Tua"
+    ],
+    "correct": 0,
+    "note": "Lor means their. Sua is also correct, but is not among these choices."
+  },
+  {
+    "task": "Complete the phrase",
+    "prompt": "___ telefon (Your phone, one person)",
+    "options": [
+      "Nosa",
+      "Tua",
+      "Vosa"
+    ],
+    "correct": 1,
+    "note": "Use tua when addressing one person."
+  },
+  {
+    "task": "Complete the sentence",
+    "prompt": "Nos ama ___ casa. (We love our house.)",
+    "options": [
+      "Sua",
+      "Vosa",
+      "Nosa"
+    ],
+    "correct": 2,
+    "note": "Nos is we; nosa is our."
+  },
+  {
+    "task": "Complete the phrase",
+    "prompt": "___ gato (My cat)",
+    "options": [
+      "Mea",
+      "Tua",
+      "Lor"
+    ],
+    "correct": 0,
+    "note": "Mea means my."
+  },
+  {
+    "task": "Build the sentence in Elefen",
+    "type": "build",
+    "prompt": "My father works.",
+    "options": [
+      "labora",
+      "tua",
+      "padre",
+      "mea"
+    ],
+    "answer": "Mea padre labora",
+    "note": "The possessive comes before the noun."
+  },
+  {
+    "task": "Build the sentence in Elefen",
+    "type": "build",
+    "prompt": "I know your brother. (Your = one person.)",
+    "options": [
+      "frate",
+      "me",
+      "nosa",
+      "conose",
+      "tua"
+    ],
+    "answer": "Me conose tua frate",
+    "note": "Conose is used for knowing a person or place."
+  },
+  {
+    "task": "Build the sentence in Elefen",
+    "type": "build",
+    "prompt": "You all have your books.",
+    "options": [
+      "libros",
+      "vosa",
+      "ave",
+      "vos",
+      "mea"
+    ],
+    "answer": "Vos ave vosa libros",
+    "note": "Vos and vosa refer to more than one person."
+  },
+  {
+    "task": "Type the translation in Elefen",
+    "type": "type",
+    "prompt": "My dog.",
+    "answer": "Mea can",
+    "note": "Can means dog."
+  },
+  {
+    "task": "Type the translation in Elefen",
+    "type": "type",
+    "prompt": "We love our family.",
+    "answer": "Nos ama nosa familia",
+    "note": "Nosa means our."
+  },
+  {
+    "task": "Type the translation in Elefen",
+    "type": "type",
+    "prompt": "They love their cat.",
+    "answer": "Los ama lor gato",
+    "note": "Both lor and sua can mean their.",
+    "alternatives": [
+      "Los ama sua gato"
+    ]
+  }
+];
+const units=[
+ {id:1,title:'Bon dia!',topic:'Greetings and introductions',desc:'Greet someone, ask how they are, introduce yourself and say goodbye.',vocab:vocab1,questions:questions1,key:'aee-elefen-lesson1-v1',tip:'<b>Grammar tip</b><br><span lang="lfn">Me</span> = I · <span lang="lfn">Tu</span> = you<br><span lang="lfn">Mea</span> = my · <span lang="lfn">Tua</span> = your<br><span lang="lfn">Es</span> means am, is or are.'},
+ {id:2,title:'Me e tu',topic:'Pronouns and basic verbs',desc:'Use personal pronouns and everyday verbs to form simple sentences.',vocab:vocab2,questions:questions2,key:'aee-elefen-lesson2-v1',tip:'<b>Grammar tip</b><br>Elefen verbs do not change with the subject: <span lang="lfn">Me parla, tu parla, el parla, nos parla, vos parla, los parla.</span><br><b>Tu</b> addresses one person; <b>vos</b> addresses more than one. <b>El</b> refers to a person and <b>lo</b> to a thing.<br>Try subject + verb + object: <span lang="lfn">Me bevi acua.</span> (I drink water.)'},
+ {"id":3,"title":"Mea e tua","topic":"Possessives and everyday objects","desc":"Express ownership, talk about your belongings and family, and describe things belonging to other people.","vocab":vocab3,"questions":questions3,"key":"aee-elefen-lesson3-v1","tip":"<b>Grammar tip</b><br>Possessive determiners go before nouns and do not change for gender or number: <span lang=\"lfn\">mea libro, mea libros.</span><br><b>Mea</b> = my · <b>tua</b> = your (singular) · <b>sua</b> = his, her, its or their · <b>nosa</b> = our · <b>vosa</b> = your (plural) · <b>lor</b> = their.<br>Both <span lang=\"lfn\">lor</span> and <span lang=\"lfn\">sua</span> are valid for “their”. For example: <span lang=\"lfn\">Los ama lor gato / Los ama sua gato.</span> (They love their cat.)"}
+];
+function load(u){try{const d=JSON.parse(localStorage.getItem(u.key)||'null');if(d&&Number.isInteger(d.best)&&d.best>=0&&d.best<=u.questions.length&&Number.isInteger(d.attempts)&&d.attempts>=0)return d}catch(e){}return {best:null,attempts:0}}
+let unit=units[0], questions=unit.questions, saved=load(unit),stage='intro',index=0,selected=-1,checked=false,score=0,misses=[],tiles=[],typed='';const app=document.getElementById('app');const xp=document.getElementById('xp');
+const pct=(n,total)=>Math.round(n/total*100);
+const norm=s=>s.toLowerCase().trim().replace(/[.!?,;:]+/g,'').replace(/\s+/g,' ');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const correctAnswer=q=>q.type?[q.answer,...(q.alternatives||[])].join(" / "):q.options[q.correct];
+function currentAnswer(q){return q.type==='build'?tiles.map(i=>q.options[i]).join(' '):q.type==='type'?typed:selected<0?'':q.options[selected]}
+function isRight(q){return q.type?[q.answer,...(q.alternatives||[])].some(a=>norm(currentAnswer(q))===norm(a)):selected===q.correct}
+function save(){saved={best:Math.max(saved.best??0,score),attempts:saved.attempts+1};try{localStorage.setItem(unit.key,JSON.stringify(saved))}catch(e){}}
+function resetAnswer(){selected=-1;checked=false;tiles=[];typed=''}
+function begin(){index=0;resetAnswer();score=0;misses=[];stage='practice';render(true)}
+function home(){stage='intro';score=0;render(true)}
+function switchUnit(id){if(stage==='practice'&&(index>0||checked||currentAnswer(questions[index]))&&!confirm('Leave this attempt? Your current answers will be lost.'))return;unit=units.find(u=>u.id===id);questions=unit.questions;saved=load(unit);home()}
+function choose(n){if(stage!=='practice'||checked)return;selected=n;render(false);document.querySelector(`[data-choice="${n}"]`)?.focus({preventScroll:true})}
+function check(){if(stage!=='practice'||checked)return;const q=questions[index];if(!currentAnswer(q).trim())return;checked=true;if(isRight(q))score++;else misses.push({index,answer:currentAnswer(q)});render(false);document.getElementById('next')?.focus({preventScroll:true})}
+function next(){if(!checked||stage!=='practice')return;if(index+1===questions.length){stage='done';save()}else{index++;resetAnswer()}render(true)}
+function nav(){const el=document.getElementById('units');el.innerHTML=units.map(u=>{const d=load(u);return `<button class="unit-tab ${u.id===unit.id?'active':''}" data-unit="${u.id}" aria-pressed="${u.id===unit.id}"><span class="unit-num">${d.attempts?'✓':u.id}</span><span><small>UNIT ${u.id}</small><b lang="lfn">${u.title}</b></span><span class="unit-score">${d.best===null?'':pct(d.best,u.questions.length)+'%'}</span></button>`}).join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(Number(b.dataset.unit)!==unit.id)switchUnit(Number(b.dataset.unit))})}
+function render(scroll=false){nav();xp.textContent='⚡ '+(score*10)+' XP';if(stage==='intro'){
+ app.innerHTML=`<div class="eyebrow">Unit ${unit.id} · La comensa</div><div class="hero"><h2 lang="lfn">${unit.title}</h2><p>Lesson ${unit.id} · ${unit.topic}</p><small>${questions.length} questions · ${questions.length*10} possible XP</small></div>${saved.best!==null?`<p class="status">Best score: ${pct(saved.best,questions.length)}% · Completed ${saved.attempts} ${saved.attempts===1?'time':'times'}</p>`:''}<h3>What you'll learn</h3><p>${unit.desc}</p><div class="vocab">${unit.vocab.map(([a,b])=>`<div><b lang="lfn">${a}</b><span>${b}</span></div>`).join('')}</div><div class="tip">${unit.tip}</div><button class="btn" id="start">Comensa! · Start lesson</button>`;document.getElementById('start').onclick=begin;
+ }else if(stage==='practice'){const q=questions[index],right=isRight(q);let exercise='';
+ if(q.type==='build'){exercise=`<div class="word-answer" aria-label="Your sentence">${tiles.length?tiles.map((n,j)=>`<button class="tile" data-remove="${j}" ${checked?'disabled':''}>${q.options[n]}</button>`).join(''):'<span class="status">Tap the words to build your answer.</span>'}</div><div class="word-bank" aria-label="Word bank">${q.options.map((w,n)=>`<button class="tile" data-tile="${n}" ${checked||tiles.includes(n)?'disabled':''}>${w}</button>`).join('')}</div><p class="status">Tap a selected word to remove it.</p>`}
+ else if(q.type==='type'){exercise=`<label class="sr" for="typed">Your translation</label><input class="typed" id="typed" lang="lfn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type in Elefen…" value="${esc(typed)}" ${checked?'disabled':''}>`}
+ else{exercise=`<div class="options" role="group" aria-label="Answer choices">${q.options.map((o,i)=>`<button data-choice="${i}" class="option ${checked&&i===q.correct?'right':checked&&i===selected?'wrong':i===selected?'selected':''}" aria-pressed="${i===selected}" ${checked?'disabled':''}><span class="num">${i+1}</span><span lang="${q.task==='Translate into English'?'en':'lfn'}">${o}</span><span class="mark">${checked&&i===q.correct?'✓':checked&&i===selected?'×':i===selected?'✓':''}</span></button>`).join('')}</div>`}
+ app.innerHTML=`<button class="back" id="home">← Lesson overview</button><div class="meta"><span>Exercise ${index+1} of ${questions.length}</span><span>${score} correct</span></div><div class="progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="${questions.length}" aria-valuenow="${index+(checked?1:0)}"><div class="bar" style="width:${100*(index+(checked?1:0))/questions.length}%"></div></div><h2 class="question">${q.task}</h2><div class="prompt" lang="${q.task.includes('into English')||q.task==='Choose the appropriate response'?'lfn':'en'}">${q.prompt}</div>${exercise}<div class="feedback ${checked&&!right?'bad':''}" role="status">${checked?`<b>${right?'Coreta! +10 XP':'Not quite. Correct answer: '+correctAnswer(q)}</b><p>${q.note}</p>`:''}</div>${checked?`<button class="btn" id="next">${index===questions.length-1?'See results':'Continua'}</button>`:`<button class="btn" id="check" ${!currentAnswer(q).trim()?'disabled':''}>Verifica · Check</button>`}`;
+ document.getElementById('home').onclick=()=>{if(index===0&&!checked||confirm('Leave this attempt? Your current answers will be lost.'))home()};app.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.choice)));app.querySelectorAll('[data-tile]').forEach(b=>b.onclick=()=>{tiles.push(Number(b.dataset.tile));render(false)});app.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{tiles.splice(Number(b.dataset.remove),1);render(false)});const input=document.getElementById('typed');if(input&&!checked){input.oninput=()=>{typed=input.value;document.getElementById('check').disabled=!typed.trim()};input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();check()}}}if(checked)document.getElementById('next').onclick=next;else document.getElementById('check').onclick=check;
+ }else{const following=units.find(u=>u.id===unit.id+1);app.innerHTML=`<div class="results"><div class="trophy" aria-hidden="true">🏆</div><div class="eyebrow">Unit ${unit.id} finished</div><h2 lang="lfn">Leson completa!</h2><p lang="lfn">Bon labora!</p><div class="stats"><div class="stat"><strong>${score*10}</strong><span>XP earned</span></div><div class="stat"><strong>${pct(score,questions.length)}%</strong><span>Accuracy</span></div><div class="stat"><strong>${score}/${questions.length}</strong><span>Correct</span></div></div><p class="status">Best score: ${pct(saved.best,questions.length)}%</p>${misses.length?`<div class="review"><h3>Review your mistakes</h3>${misses.map(m=>{const q=questions[m.index];return `<article><b>${q.prompt}</b><p>Your answer: ${esc(m.answer)}</p><p>Correct: <strong>${correctAnswer(q)}</strong></p><p>${q.note}</p></article>`}).join('')}</div>`:'<p>Perfeta! Every answer was correct.</p>'}${following?`<button class="btn" id="next-unit">Continue to Unit ${following.id} →</button><button class="btn secondary" id="again">Practice again</button>`:'<button class="btn" id="again">Practice again</button>'}<button class="btn secondary" id="home">Lesson overview</button></div>`;document.getElementById('again').onclick=begin;document.getElementById('home').onclick=home;if(following)document.getElementById('next-unit').onclick=()=>switchUnit(following.id)}
+ if(scroll){window.scrollTo(0,0);const title=app.querySelector('h2');if(title){title.tabIndex=-1;title.focus({preventScroll:true})}}
+}
+document.addEventListener('keydown',e=>{if(stage!=='practice'||questions[index].type||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;if(!checked&&['1','2','3'].includes(e.key)){choose(Number(e.key)-1);e.preventDefault()}});render();
+</script></body></html>
