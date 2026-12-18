@@ -3,1069 +3,451 @@
 <html lang="lfn">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071a2f">
-
-  <title>La Republica de Gavári</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gavári — un jornal digital en Elefen sur un isola imajinal.">
+  <title>Gavári | La jornal de la isola</title>
   <style>
     :root {
-      --navy-950: #03101d;
-      --navy-900: #071a2f;
-      --navy-800: #0c2946;
-      --blue-600: #176b9d;
-      --teal-500: #2a9d8f;
-      --gold-500: #d8ad52;
-      --red-500: #d94f4f;
-      --white: #ffffff;
-      --off-white: #f5f7fa;
-      --text: #122033;
-      --muted: #607085;
-      --line: #dce4eb;
-      --shadow: 0 22px 60px rgba(0, 17, 35, 0.22);
-      --radius-xl: 24px;
-      --radius-lg: 17px;
-      --max: 1180px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
-        BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--text);
-      background:
-        linear-gradient(rgba(3, 16, 29, 0.75), rgba(3, 16, 29, 0.96)),
-        url("images/island.jpg") center top / cover fixed no-repeat;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .utility-bar {
-      background: rgba(1, 9, 18, 0.96);
-      color: #d7e4ef;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
-    }
-
-    .utility-inner,
-    .shell {
-      width: min(100%, var(--max));
-      margin: 0 auto;
-      padding-left: 18px;
-      padding-right: 18px;
-    }
-
-    .utility-inner {
-      min-height: 38px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      font-size: 0.76rem;
-    }
-
-    .official-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      letter-spacing: 0.025em;
-    }
-
-    .official-label::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--gold-500);
-      box-shadow: 0 0 0 4px rgba(216, 173, 82, 0.14);
-    }
-
-    .utility-links {
-      display: flex;
-      gap: 18px;
-      color: #acbdcc;
-    }
-
-    .utility-links a:hover {
-      color: white;
-    }
-
-    .shell {
-      padding-bottom: 46px;
-    }
-
-    .brand-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 26px;
-      padding: 24px 3px 22px;
-      color: white;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      min-width: 0;
-    }
-
-   .Seal1 {
-  width: 100px;
-  height: 100px;
-  flex: 0 0 100px;
-  border-radius: 50%;
-  background: transparent;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-  overflow: hidden;
-}
-
-.Seal1 img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 50%;
-}
-
-    .brand-copy h1 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.75rem, 4vw, 2.55rem);
-      line-height: 1.02;
-      letter-spacing: 0.01em;
-    }
-
-    .brand-copy p {
-      margin: 7px 0 0;
-      max-width: 720px;
-      color: #d5e1eb;
-      font-size: 0.92rem;
-      line-height: 1.48;
-    }
-
-    .domain {
-      flex: 0 0 auto;
-      padding: 10px 14px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      font-size: 0.77rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      backdrop-filter: blur(10px);
-    }
-
-    .main-nav {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px;
-      overflow-x: auto;
-      border-radius: 15px 15px 0 0;
-      background: rgba(255, 255, 255, 0.98);
-      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.16);
-    }
-
-    .main-nav a {
-      min-width: 108px;
-      padding: 13px 17px;
-      border-radius: 10px;
-      color: #35475a;
-      text-align: center;
-      font-size: 0.86rem;
-      font-weight: 800;
-      transition: 0.16s ease;
-    }
-
-    .main-nav a:hover {
-      color: var(--blue-600);
-      background: #edf5fa;
-      transform: translateY(-1px);
-    }
-
-    .main-nav .active {
-      color: white;
-      background: var(--navy-800);
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.34fr) minmax(310px, 0.66fr);
-      overflow: hidden;
-      min-height: 470px;
-      border-radius: 0 0 var(--radius-xl) var(--radius-xl);
-      background: white;
-      box-shadow: var(--shadow);
-    }
-
-    .hero-main {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: clamp(36px, 6vw, 72px);
-      background:
-        linear-gradient(
-          90deg,
-          rgba(255, 255, 255, 0.99),
-          rgba(255, 255, 255, 0.95) 62%,
-          rgba(255, 255, 255, 0.58)
-        ),
-        url("images/island.jpg") center / cover no-repeat;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      margin-bottom: 18px;
-      padding: 7px 11px;
-      border: 1px solid #cee0ea;
-      border-radius: 999px;
-      color: var(--blue-600);
-      background: #eef6fa;
-      font-size: 0.72rem;
-      font-weight: 900;
-      letter-spacing: 0.105em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--red-500);
-    }
-
-    .hero h2 {
-      max-width: 760px;
-      margin: 0;
-      color: var(--navy-900);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.25rem, 5.6vw, 4.4rem);
-      line-height: 1;
-      letter-spacing: -0.03em;
-    }
-
-    .hero-lead {
-      max-width: 700px;
-      margin: 22px 0 0;
-      color: #394d61;
-      font-size: clamp(1rem, 1.7vw, 1.12rem);
-      line-height: 1.76;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 11px;
-      margin-top: 30px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 46px;
-      padding: 0 19px;
-      border-radius: 11px;
-      font-size: 0.88rem;
-      font-weight: 850;
-      transition: 0.16s ease;
-    }
-
-    .button:hover {
-      transform: translateY(-2px);
-    }
-
-    .button-primary {
-      color: white;
-      background: var(--navy-800);
-      box-shadow: 0 10px 24px rgba(12, 41, 70, 0.22);
-    }
-
-    .button-primary:hover {
-      background: var(--blue-600);
-    }
-
-    .button-secondary {
-      color: var(--navy-800);
-      background: white;
-      border: 1px solid #bdd0dc;
-    }
-
-    .button-secondary:hover {
-      box-shadow: 0 10px 24px rgba(12, 41, 70, 0.12);
-    }
-
-    .facts-panel {
-      padding: 30px;
-      color: white;
-      background: linear-gradient(155deg, var(--navy-900), var(--navy-800));
-    }
-
-    .facts-panel h3 {
-      margin: 0 0 19px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.4rem;
-    }
-
-    .facts {
-      margin: 0;
-      display: grid;
-      gap: 2px;
-    }
-
-    .fact {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 18px;
-      padding: 14px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .fact dt {
-      color: #aabed0;
-      font-size: 0.73rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .fact dd {
-      margin: 0;
-      text-align: right;
-      font-size: 0.88rem;
-      font-weight: 800;
-    }
-
-    .status {
-      margin: 24px 0 0;
-      padding: 14px;
-      border-left: 3px solid var(--gold-500);
-      color: #dae5ed;
-      background: rgba(255, 255, 255, 0.07);
-      font-size: 0.81rem;
-      line-height: 1.55;
-    }
-
-    .dashboard {
-      display: grid;
-      grid-template-columns: 1.28fr 0.92fr;
-      gap: 22px;
-      margin-top: 24px;
-    }
-
-    .panel {
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: rgba(255, 255, 255, 0.985);
-      box-shadow: 0 13px 34px rgba(0, 20, 40, 0.13);
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      padding: 21px 22px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .panel-kicker {
-      margin: 0 0 4px;
-      color: var(--blue-600);
-      font-size: 0.7rem;
-      font-weight: 900;
-      letter-spacing: 0.11em;
-      text-transform: uppercase;
-    }
-
-    .panel-header h3 {
-      margin: 0;
-      color: var(--navy-900);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.4rem;
-    }
-
-    .panel-link {
-      color: var(--blue-600);
-      font-size: 0.78rem;
-      font-weight: 850;
-      white-space: nowrap;
-    }
-
-    .panel-link:hover {
-      text-decoration: underline;
-    }
-
-    .news-layout {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-    }
-
-    .lead-story {
-      padding: 22px;
-      border-right: 1px solid var(--line);
-    }
-
-    .lead-image {
-      aspect-ratio: 16 / 9;
-      overflow: hidden;
-      border-radius: 12px;
-      background: #eef2f5;
-    }
-
-    .lead-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .story-type {
-      margin: 16px 0 7px;
-      color: var(--red-500);
-      font-size: 0.7rem;
-      font-weight: 900;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-    }
-
-    .lead-story h4 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.52rem;
-      line-height: 1.17;
-    }
-
-    .lead-story p {
-      margin: 11px 0 0;
-      color: var(--muted);
-      font-size: 0.87rem;
-      line-height: 1.62;
-    }
-
-    .news-list {
-      display: grid;
-    }
-
-    .news-item {
-      padding: 20px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .news-item:last-child {
-      border-bottom: 0;
-    }
-
-    .news-item time {
-      color: var(--muted);
-      font-size: 0.71rem;
-      font-weight: 800;
-    }
-
-    .news-item h4 {
-      margin: 7px 0 0;
-      font-size: 0.98rem;
-      line-height: 1.36;
-    }
-
-    .sports-body {
-      padding: 22px;
-    }
-
-    .score-card {
-      padding: 20px;
-      border-radius: 12px;
-      color: white;
-      background: linear-gradient(135deg, var(--navy-800), var(--blue-600));
-    }
-
-    .score-label {
-      margin: 0 0 12px;
-      color: #cde3ef;
-      font-size: 0.69rem;
-      font-weight: 900;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .score-row {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-      gap: 14px;
-      align-items: center;
-    }
-
-    .team {
-      font-size: 0.87rem;
-      font-weight: 850;
-    }
-
-    .team:last-child {
-      text-align: right;
-    }
-
-    .score {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 2.2rem;
-      white-space: nowrap;
-    }
-
-    .scorers {
-      margin: 12px 0 0;
-      color: #d8e8f2;
-      font-size: 0.74rem;
-      line-height: 1.5;
-    }
-
-    .fixtures {
-      display: grid;
-      gap: 11px;
-      margin-top: 18px;
-    }
-
-    .fixture {
-      display: grid;
-      grid-template-columns: 48px 1fr;
-      gap: 13px;
-      align-items: center;
-      padding: 13px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--off-white);
-    }
-
-    .fixture-date {
-      color: var(--blue-600);
-      text-align: center;
-      font-size: 0.73rem;
-      font-weight: 900;
-    }
-
-    .fixture-match {
-      color: #394a5c;
-      font-size: 0.82rem;
-      font-weight: 800;
-    }
-
-    .lower-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      margin-top: 24px;
-    }
-
-    .content-card {
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: rgba(255, 255, 255, 0.985);
-      box-shadow: 0 13px 34px rgba(0, 20, 40, 0.13);
-    }
-
-    .content-card.dark {
-      color: white;
-      background: linear-gradient(145deg, var(--navy-900), var(--navy-800));
-      border-color: rgba(255, 255, 255, 0.08);
-    }
-
-    .section-tag {
-      margin: 0 0 8px;
-      color: var(--blue-600);
-      font-size: 0.7rem;
-      font-weight: 900;
-      letter-spacing: 0.11em;
-      text-transform: uppercase;
-    }
-
-    .dark .section-tag {
-      color: #79bddf;
-    }
-
-    .content-card h3 {
-      margin: 0 0 14px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.56rem;
-    }
-
-    .content-card p {
-      margin: 0;
-      color: #405267;
-      font-size: 0.9rem;
-      line-height: 1.74;
-    }
-
-    .content-card p + p {
-      margin-top: 13px;
-    }
-
-    .dark p {
-      color: #d3e0ea;
-    }
-
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .service {
-      padding: 15px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 11px;
-      background: rgba(255, 255, 255, 0.07);
-      transition: 0.16s ease;
-    }
-
-    .service:hover {
-      transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.12);
-    }
-
-    .service strong {
-      display: block;
-      font-size: 0.89rem;
-    }
-
-    .service span {
-      display: block;
-      margin-top: 4px;
-      color: #b9cad7;
-      font-size: 0.73rem;
-      line-height: 1.42;
-    }
-
-    .footer {
-      margin-top: 27px;
-      padding: 22px 3px 0;
-      color: #bdcbd7;
-      font-size: 0.74rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 18px;
-      padding-top: 19px;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .footer a:hover {
-      color: white;
-      text-decoration: underline;
-    }
-
-    @media (max-width: 960px) {
-      .hero,
-      .dashboard,
-      .lower-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .news-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .lead-story {
-        border-right: 0;
-        border-bottom: 1px solid var(--line);
-      }
-    }
-
-    @media (max-width: 700px) {
-      .utility-links,
-      .domain {
-        display: none;
-      }
-
-      .brand-row {
-        align-items: flex-start;
-      }
-
-      .Seal1 {
-        width: 66px;
-        height: 66px;
-        flex-basis: 66px;
-      }
-
-      .main-nav a {
-        min-width: 98px;
-      }
-
-      .hero-main {
-        padding: 36px 24px;
-      }
-
-      .hero-actions {
-        display: grid;
-      }
-
-      .button {
-        width: 100%;
-      }
-
-      .score-row {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-
-      .team:last-child {
-        text-align: center;
-      }
-
-      .service-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-inner {
-        flex-direction: column;
-      }
+      --paper: #f7f4ed;
+      --surface: #fffdf8;
+      --ink: #222b2d;
+      --muted: #606a69;
+      --navy: #123e47;
+      --accent: #98512f;
+      --line: #d4d0c6;
+      --light: #e8eeea;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--serif); }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .wrap { max-width: 1180px; width: calc(100% - 64px); margin-inline: auto; }
+    .top-bar { background: var(--navy); color: #fff; font: 12px/1.5 var(--sans); }
+    .top-bar .wrap { min-height: 42px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 8px; }
+    .top-bar p { margin: 0; }
+    .fiction { opacity: .91; }
+    .masthead { text-align: center; padding: 24px 0 20px; border-bottom: 1px solid var(--ink); }
+    .masthead h1 { color: var(--navy); font-size: clamp(3.8rem, 12.8vw, 8.5rem); letter-spacing: -.075em; font-weight: 700; line-height: .93; margin: 0; }
+    .masthead h1 a { text-decoration: none; }
+    .masthead p { margin: 14px 0 0; font: 600 12px/1.4 var(--sans); letter-spacing: .21em; text-transform: uppercase; color: var(--muted); }
+    nav { border-bottom: 3px double var(--ink); }
+    nav ul { padding: 0; margin: 0; list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 0 25px; }
+    nav a { display: block; padding: 13px 3px; font: 650 13px/1.2 var(--sans); text-decoration: none; }
+    nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
+    main { padding-block: 30px 45px; }
+    section { scroll-margin-top: 20px; }
+    h2, h3, p { overflow-wrap: break-word; }
+    h2, h3 { line-height: 1.12; }
+    .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-top: 3px solid var(--navy); padding-top: 10px; margin: 36px 0 20px; }
+    .section-heading h2 { font-size: 29px; margin: 0; color: var(--navy); }
+    .section-heading p { margin: 0; color: var(--muted); font: 12px/1.5 var(--sans); }
+    .lead-grid { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); }
+    .lead { padding-right: 30px; }
+    .lead h2 { font-size: clamp(2.15rem, 4.5vw, 4.25rem); line-height: 1.04; letter-spacing: -.037em; margin: 10px 0 14px; }
+    .lead .intro { font-size: clamp(1.12rem, 1.5vw, 1.35rem); line-height: 1.48; color: #485455; margin: 0 0 15px; }
+    .lead .body-copy { max-width: 70ch; }
+    .kicker { color: var(--accent); font: 750 11px/1.5 var(--sans); letter-spacing: .11em; text-transform: uppercase; margin: 0 0 8px; }
+    .meta { color: var(--muted); font: 12px/1.5 var(--sans); margin: 0 0 12px; }
+    .body-copy { margin-top: 0; }
+    .lead .body-copy p, .story .body-copy p { margin: 0 0 13px; }
+    .briefs { border-left: 1px solid var(--line); padding-left: 26px; }
+    .briefs-title { margin: 0 0 14px; color: var(--navy); font-size: 22px; }
+    .brief + .brief { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 20px; }
+    .brief h3 { font-size: 24px; letter-spacing: -.015em; margin: 4px 0 10px; }
+    .brief p:not(.kicker) { margin: 0 0 9px; }
+    details { font-size: 15px; }
+    summary { color: var(--navy); font-family: var(--sans); font-size: 12px; font-weight: 700; cursor: pointer; }
+    summary:hover { text-decoration: underline; }
+    details[open] summary { margin-bottom: 12px; }
+    details p:last-child { margin-bottom: 0; }
+    .stories { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+    .story { min-width: 0; padding: 0 23px 0 0; border-right: 1px solid var(--line); }
+    .story:last-child { padding-right: 0; border-right: 0; }
+    .story h3 { font-size: 25px; letter-spacing: -.015em; margin: 6px 0 11px; }
+    .story > p:not(.kicker):not(.meta) { margin: 0 0 12px; }
+    .sport-grid { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 24px; }
+    .sport-story { border-right: 1px solid var(--line); padding-right: 25px; }
+    .sport-story h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.025em; margin: 4px 0 12px; }
+    .score { background: var(--navy); color: white; padding: 20px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; text-align: center; margin: 18px 0; font-family: var(--sans); }
+    .score strong { font-size: 34px; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .score span { font-size: 13px; font-weight: 600; }
+    .standings { background: var(--surface); padding: 18px; border: 1px solid var(--line); }
+    .standings h3 { margin: 0 0 14px; color: var(--navy); font-size: 21px; }
+    table { width: 100%; border-collapse: collapse; font: 13px/1.5 var(--sans); }
+    th, td { padding: 9px 4px; text-align: left; border-bottom: 1px solid var(--line); }
+    th { font-size: 11px; color: var(--muted); font-weight: 700; }
+    th:last-child, td:last-child, .number { text-align: right; font-variant-numeric: tabular-nums; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .weather { background: var(--light); border: 1px solid #bccdc5; padding: 22px; }
+    .weather-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 25px; align-items: center; }
+    .weather-now { border-right: 1px solid #bccdc5; padding-right: 25px; }
+    .weather-now h3 { margin: 0; font-size: 25px; color: var(--navy); }
+    .temperature { margin: 10px 0 4px; color: var(--navy); font: 650 54px/1 var(--sans); letter-spacing: -.06em; }
+    .weather-now p { margin: 6px 0; }
+    .weather-now .meta { color: #465b58; }
+    .forecast { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); text-align: center; }
+    .forecast-item { padding: 8px 10px; }
+    .forecast-item + .forecast-item { border-left: 1px solid #bccdc5; }
+    .forecast-item h4 { font: 700 13px var(--sans); margin: 0 0 8px; }
+    .forecast-item .symbol { font-size: 2.2rem; line-height: 1.2; margin-bottom: 8px; color: var(--navy); }
+    .forecast-item strong { display: block; font: 650 17px var(--sans); white-space: nowrap; }
+    .forecast-item p { font: 12px/1.5 var(--sans); margin: 6px 0 0; color: #465b58; }
+    footer { border-top: 3px double var(--ink); padding: 26px 0 35px; }
+    .footer-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 22px; }
+    .footer-logo { font: 700 34px/1 var(--serif); color: var(--navy); text-decoration: none; letter-spacing: -.05em; }
+    .footer-copy { max-width: 570px; color: var(--muted); margin: 0; font: 12px/1.6 var(--sans); }
+    @media (max-width: 850px) {
+      .wrap { width: calc(100% - 40px); }
+      .lead-grid { grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); }
+      .lead { padding-right: 20px; }
+      .briefs { padding-left: 20px; }
+      .stories { gap: 18px; }
+      .story { padding-right: 16px; }
+      .story h3 { font-size: 23px; }
+      .sport-grid { gap: 18px; }
+      .sport-story { padding-right: 18px; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: calc(100% - 32px); }
+      .top-bar .wrap { font-size: 11px; gap: 4px; }
+      .masthead { padding-block: 21px 17px; }
+      .masthead p { letter-spacing: .12em; font-size: 10px; }
+      nav ul { justify-content: center; gap: 0 14px; }
+      nav a { font-size: 12px; padding-block: 11px; }
+      main { padding-top: 21px; }
+      .lead-grid, .stories, .sport-grid, .weather-grid { grid-template-columns: minmax(0,1fr); }
+      .lead, .sport-story { padding-right: 0; border: 0; }
+      .briefs { border-left: 0; border-top: 1px solid var(--line); margin-top: 23px; padding: 18px 0 0; }
+      .stories { gap: 0; }
+      .story { padding: 18px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .story:first-child { padding-top: 0; }
+      .story:last-child { border-bottom: 0; padding-bottom: 0; }
+      .section-heading { margin-top: 30px; }
+      .section-heading h2 { font-size: 26px; }
+      .section-heading p { text-align: right; }
+      .weather-now { border-right: 0; border-bottom: 1px solid #bccdc5; padding: 0 0 17px; }
+      .weather { padding: 17px; }
+      .forecast-item { padding: 3px 5px; }
+      .forecast-item strong { font-size: 14px; }
+      .footer-row { flex-direction: column; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      body { background: white; }
+      .wrap { width: 100%; }
+      nav, summary { display: none; }
+      .top-bar { background: none; color: black; }
+      details:not([open]) > :not(summary) { display: block; }
+      .story, .brief, .standings, .weather { break-inside: avoid; }
     }
   </style>
 </head>
 
-<body>
-  <div class="utility-bar">
-    <div class="utility-inner">
-      <span class="official-label">
-        Loca ueb ofisial de la Republica de Gavári
-      </span>
+<body id="inicio">
 
-      <nav class="utility-links" aria-label="Naviga ajuntada">
-        <a href="#about">Sur Gavári</a>
-        <a href="/news/">Novas</a>
-        <a href="/sports/">Sportes</a>
-      </nav>
+  <!-- EDITA ASI: data de la edita e descrive de la projeta. -->
+  <div class="top-bar">
+    <div class="wrap">
+      <p><time datetime="2026-12-18">Venerdi, 18 desembre 2026</time></p>
+      <p class="fiction">Un isola imajinal · Un jornal en Elefen</p>
     </div>
   </div>
 
-  <div class="shell">
-    <header>
-      <div class="brand-row">
-        <div class="brand">
-          <div class="Seal1">
-            <img
-              src="images/Seal1.png"
-              alt="Selo ofisial de Gavári"
-            >
-          </div>
+  <header class="wrap masthead">
+    <h1><a href="#inicio">Gavári</a></h1>
+    <p>La jornal digital de la isola</p>
+  </header>
 
-          <div class="brand-copy">
-            <h1>La Republica de Gavári</h1>
-            <p>La loca ueb ofisial de la nasion de Gavári.</p>
-          </div>
-        </div>
+  <nav class="wrap" aria-label="Seciones de la jornal">
+    <ul>
+      <li><a href="#novas">Novas</a></li>
+      <li><a href="#economia">Economia</a></li>
+      <li><a href="#sporte">Sporte</a></li>
+      <li><a href="#clima">Clima</a></li>
+      <li><a href="#cultur">Cultur</a></li>
+      <li><a href="#vive-dial">Vive dial</a></li>
+      <li><a href="https://learn-elefen.github.io/practice/" target="_blank" rel="noopener noreferrer">Aprende Elefen</a></li>
+    </ul>
+  </nav>
 
-        <span class="domain">GAVARI.ORG</span>
-      </div>
+  <main class="wrap">
 
-      <nav class="main-nav" aria-label="Naviga xef">
-        <a class="active" href="/">Paje prima</a>
-        <a href="/news/">Novas</a>
-        <a href="/sports/">Sportes</a>
-        <a href="/weather/">Clima</a>
-        <a href="/learn/">Aprende Elefen</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-main">
-
-          <h2>Bonveni a Gavári.</h2>
-
-          <p class="hero-lead">
-            Gavári es un peti nasion pasifica situada 490 cilometres a sude-este de Hawaii. Lo es 
-            conoseda per sua belia natural, sua comunias forte e sua ama de futbal.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="/news/">
-              Leje la novas
-            </a>
-
-            <a class="button button-secondary" href="/sports/">
-              La Liga Elefen
-            </a>
-          </div>
-        </div>
-
-        <aside class="facts-panel">
-          <h3>Informa nasional</h3>
-
-          <dl class="facts">
-            <div class="fact">
-              <dt>Capital</dt>
-              <dd>Site de Gavári</dd>
-            </div>
-
-            <div class="fact">
-              <dt>Lingua ofisial</dt>
-              <dd>Elefen</dd>
-            </div>
-
-            <div class="fact">
-              <dt>Abitores</dt>
-              <dd>56&nbsp;819</dd>
-            </div>
-
-            <div class="fact">
-              <dt>Area total</dt>
-              <dd>760 km²</dd>
-            </div>
-
-            <div class="fact">
-              <dt>Unia de mone</dt>
-              <dd>Gavári Kala</dd>
-            </div>
-
-            <div class="fact">
-              <dt>Rejion</dt>
-              <dd>Mar Pasifica</dd>
-            </div>
-          </dl>
-
-          <p class="status">
-            La loca ueb es en developa. Nova pajes e informa va es
-            ajuntada con la tempo.
-          </p>
-        </aside>
-      </section>
-
-      <section class="dashboard">
-        <article class="panel">
-          <div class="panel-header">
-            <div>
-              <p class="panel-kicker">Servi nasional de novas</p>
-              <h3>Novas la plu resente</h3>
-            </div>
-
-            <a class="panel-link" href="/news/">
-              Vide tota →
-            </a>
-          </div>
-
-          <div class="news-layout">
-            <article class="lead-story">
-              <div class="lead-image">
-                <img
-                  src="images/island.jpg"
-                  alt="La costa de Gavári"
-                >
-              </div>
-
-              <p class="story-type">Nasion</p>
-
-              <h4>Un viaja nova de naveta a cada soldi</h4>
-
-              <p>
-                La governa ia publici un orario nova per la naveta entre Site de Gavári e Costa Orin. Comensante a 20 desembre, la naveta va parti ance a la ora 16:00 de Site de Gavári cada soldi. La pasajores va ave plu tempo per visita la site ante reveni a Costa Orin.
-              </p>
-            </article>
-
-            <div class="news-list">
-              <article class="news-item">
-                <time datetime="2026-12-13">13 desembre 2026</time>
-                <h4><a href="/news/#sportes">Bosal ia fa la gol de 3–2 en la minuto 89.</a></h4>
-              </article>
-
-              <article class="news-item">
-                <time datetime="2026-12-13">13 desembre 2026</time>
-                <h4><a href="/news/#mercato">La mercato de la porto va resta abrida asta 14:00 cada soldi.</a></h4>
-              </article>
-
-              <article class="news-item">
-                <time datetime="2026-12-13">13 desembre 2026</time>
-                <h4><a href="/news/#biblioteca">La biblioteca prepara un esibi de fotos vea.</a></h4>
-              </article>
-            </div>
+    <!-- NOVAS -->
+    <section id="novas" aria-label="Novas prinsipal">
+      <div class="lead-grid">
+        <article class="lead">
+          <p class="kicker">Novas prinsipal · Construi</p>
+          <h2>La construi de un ponte nova comensa en Porto Sola</h2>
+          <p class="intro">La ponte va lia du partes de la site e va permete un viaja plu rapida entre la porto e la sentro.</p>
+          <p class="meta"><time datetime="2026-12-18">18 desembre 2026</time> · Porto Sola</p>
+          <div class="body-copy">
+            <p>La governa de la site ia anunsia oji ce la construi de la ponte va comensa en janero. La projeta inclui un via per autos, un via per bisicletas e un via per persones a pede.</p>
+            <p>En esta momento, multe abitantes debe traversa la sentro de la site per ariva a la porto. La ponte nova va redui la tempo de viaja, spesial a la matina.</p>
+            <details>
+              <summary>Leje plu</summary>
+              <p>La governa espera ce la ponte va es completa a la fini de 2027. Durante la construi, alga stradas va es cluida per un tempo limitada.</p>
+              <p>La abitantes pote vide la planos de la ponte a la ofisia de la site tra la semana prosima.</p>
+            </details>
           </div>
         </article>
 
-        <aside class="panel">
-          <div class="panel-header">
-            <div>
-              <p class="panel-kicker">La Liga Elefen</p>
-              <h3>Sportes</h3>
-            </div>
+        <aside class="briefs" aria-label="Otra novas">
+          <h3 class="briefs-title">Otra novas</h3>
 
-            <a class="panel-link" href="/sports/">
-              Vide tota →
-            </a>
-          </div>
+          <article class="brief">
+            <p class="kicker">Vive dial</p>
+            <h3>Un biblioteca nova per la enfantes de Vale Verde</h3>
+            <p>La biblioteca va abri en janero con libros, un sala per leje e un programa de ativias per enfantes.</p>
+            <details>
+              <summary>Leje plu</summary>
+              <p>La persones de la vila ia dona plu ca 400 libros. La biblioteca va es libre per tota la abitantes.</p>
+            </details>
+          </article>
 
-          <div class="sports-body">
-            <div class="score-card">
-              <p class="score-label">Puntos final · 13 des.</p>
+          <article class="brief">
+            <p class="kicker">Transporte</p>
+            <h3>Un servi nova de bus va comensa a lundi</h3>
+            <p>La rutes nova va lia Porto Sola, Vale Verde e Costa Mar.</p>
+            <details>
+              <summary>Leje plu</summary>
+              <p>La busos va viaja de 6 oras a la matina asta 21 oras a la sera.</p>
+            </details>
+          </article>
 
-              <div class="score-row">
-                <span class="team">Porto de Elefen</span>
-
-                <strong class="score">3–2</strong>
-
-                <span class="team">Monte Roja</span>
-              </div>
-
-              <p class="scorers">
-                Bosal 34’, 89’ · Cruz 58’ · Vidal 12’, 81’
-              </p>
-            </div>
-
-            <div class="fixtures">
-              <div class="fixture">
-                <span class="fixture-date">13 des.</span>
-                <span class="fixture-match">
-                  Porto de Elefen 3–2 Monte Roja
-                </span>
-              </div>
-
-              <div class="fixture">
-                <span class="fixture-date">13 des.</span>
-                <span class="fixture-match">
-                  Vale Verde 0–1 Rio Clara
-                </span>
-              </div>
-
-              <div class="fixture">
-                <span class="fixture-date">12 des.</span>
-                <span class="fixture-match">
-                  Site Nova 1–1 Costa Orin
-                </span>
-              </div>
-
-              <div class="fixture">
-                <span class="fixture-date">12 des.</span>
-                <span class="fixture-match">
-                  Pinos Alta 2–0 Lago Serena
-                </span>
-              </div>
-            </div>
-          </div>
+          <article class="brief">
+            <p class="kicker">Ambiente</p>
+            <h3>La abitantes va puri la plaja a saturdi</h3>
+            <p>Tota persones es invitada a participa a la puri de la plaja de Costa Mar.</p>
+          </article>
         </aside>
-      </section>
-
-     <section class="lower-grid">
-  <article id="about" class="content-card">
-    <p class="section-tag">Sur la nasion</p>
-
-    <h3>La isola de Gavári</h3>
-
-    <p>
-      Gavári ia es colonida par persones de paises diversa e no ia
-      ave un sola lingua parlada par la majoria.
-    </p>
-
-    <p>
-      Elefen ia es introduida como un lingua comun per la governa,
-      la scolas e la comersia, e per fasili la comunica entre comunias.
-    </p>
-
-    <p>
-      Con la tempo, la enfantes ia crese parlante lo en paralel con
-      la linguas de sua familias, e tra alga jeneras lo ia deveni la
-      lingua xef usada a cada dia par la popla.
-    </p>
-
-    <p>
-      Oji, Gavári es un nasion pasosa, conoseda per sua belia natural,
-      sua comunias forte e sua ama de futbal. Contra ce la pais es peti,
-      lo ave un economia moderna, un nivel alta de vive e un cultur
-      cual estima la educa, la coopera e la proteje de la ambiente.
-    </p>
-
-    <p>
-      Visitores de la mundo intera veni per joia sua plaias,
-      montanias, forestas e sua popla amable.
-    </p>
-
-    <p>
-      An con la usa de elefen normal en la educa, la governa e la
-      medias, la popla de Gavári ia developa, tra la anios, sua
-      propre modo de parla, con espresas local, un pronunsia
-      distinguida e un vocabulo influeda par la istoria e la
-      cultur de la isola.
-    </p>
-  </article>
-</section>
-
-        
-
-        <article class="content-card dark">
-          <p class="section-tag">Servis e informa</p>
-
-          <h3>Esplora Gavári</h3>
-
-          <p>
-            La pajes de Gavári presenta la novas de nosa nasion, reportas e corentis de la
-            sportes de nosa isola, nosa clima e informa jeneral sur la pais.
-          </p>
-
-          <div class="service-grid">
-            <a class="service" href="/news/">
-              <strong>Novas</strong>
-              <span>Reportas e anunsias de la nasion.</span>
-            </a>
-
-            <a class="service" href="/sports/">
-              <strong>Sportes</strong>
-              <span>La Liga Elefen, resultas e gradis.</span>
-            </a>
-
-            <a class="service" href="/weather/">
-              <strong>Clima</strong>
-              <span>Informa sur la clima de alga sites de Gavári.</span>
-            </a>
-
-            <a class="service" href="/learn/">
-              <strong>Aprende Elefen</strong>
-              <span>Lesones, disionario e gramatica.</span>
-            </a>
-          </div>
-        </article>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        <span>
-          © 2026 Republica de Gavári · Gavari.org
-        </span>
-
-        <nav class="footer-links">
-          <a href="/">Paje prima</a>
-          <a href="/news/">Novas</a>
-          <a href="/sports/">Sportes</a>
-          <a href="/weather/">Clima</a>
-        </nav>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <!-- ECONOMIA -->
+    <section id="economia">
+      <div class="section-heading">
+        <h2>Economia</h2>
+        <p>Comersia e labora</p>
+      </div>
+
+      <div class="stories">
+        <article class="story">
+          <p class="kicker">Mercato</p>
+          <h3>Un mercado nova va abri en la porto</h3>
+          <p>La agricultores va pote vende sua frutas, vejetales e otra produidas direta a la abitantes de la site.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>La mercado va es abrida a cada saturdi de 7 asta 13 oras. La governa espera ce lo va aida la negosios peti de la isola.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Turisme</p>
+          <h3>La oteles de Costa Mar espeta multe visitantes</h3>
+          <p>La proprietores de oteles dise ce la temporada de vacansas va es bon per la economia local.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>Alga oteles va nesesa plu persones per labora durante la prosima du menses.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Labora</p>
+          <h3>Un programa de instrui per jovenes</h3>
+          <p>La scola profesional de Porto Sola va ofre cursos de construi, informatica e administra de negosios.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>La cursos va comensa en febrero e va es libre per 60 estudiantes.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- SPORTE -->
+    <section id="sporte">
+      <div class="section-heading">
+        <h2>Sporte</h2>
+        <p>Liga de futbal de Gavári</p>
+      </div>
+
+      <div class="sport-grid">
+        <article class="sport-story">
+          <p class="kicker">Futbal · La partida ultima</p>
+          <h3>Porto Sola vinse Costa Mar e resta a la prima loca</h3>
+          <p>Porto Sola ia gania 2–1 en un partida multe interesante a la stadion de Costa Mar.</p>
+
+          <div class="score" aria-label="Porto Sola 2, Costa Mar 1">
+            <span>Porto Sola</span>
+            <strong>2 – 1</strong>
+            <span>Costa Mar</span>
+          </div>
+
+          <p class="meta">17 desembre 2026 · Costa Mar</p>
+          <p>La gol final ia veni en la minuto 87. Con esta resulta, Porto Sola ave 22 puntos e continua a la prima loca de la liga.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>A la semana prosima, Porto Sola va jua contra Vale Verde. Costa Mar va visita la ecipo de Monte Azul.</p>
+          </details>
+        </article>
+
+        <div class="standings">
+          <h3>Clasifica de la liga</h3>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Loca</th>
+                <th scope="col">Ecipo</th>
+                <th scope="col" class="number">Partidas</th>
+                <th scope="col">Puntos</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Porto Sola</td><td class="number">9</td><td><strong>22</strong></td></tr>
+              <tr><td>2</td><td>Vale Verde</td><td class="number">9</td><td>19</td></tr>
+              <tr><td>3</td><td>Costa Mar</td><td class="number">9</td><td>16</td></tr>
+              <tr><td>4</td><td>Monte Azul</td><td class="number">9</td><td>13</td></tr>
+              <tr><td>5</td><td>Santa Luma</td><td class="number">9</td><td>8</td></tr>
+              <tr><td>6</td><td>Vale Norte</td><td class="number">9</td><td>5</td></tr>
+            </tbody>
+          </table>
+          <p class="meta" style="margin-top:12px;margin-bottom:0">Pos 9 partidas de cada ecipo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIMA -->
+    <section id="clima">
+      <div class="section-heading">
+        <h2>Clima</h2>
+        <p>Porto Sola · Gavári</p>
+      </div>
+
+      <div class="weather">
+        <div class="weather-grid">
+          <div class="weather-now">
+            <h3>Oji</h3>
+            <div class="temperature">28°C</div>
+            <p>Sol e alga nubes</p>
+            <p class="meta">Vento de este · 15 km/h</p>
+            <p class="meta">Masima 30°C · Minima 24°C</p>
+          </div>
+
+          <div class="forecast">
+            <div class="forecast-item">
+              <h4>Saturdi</h4>
+              <div class="symbol" aria-hidden="true">☀</div>
+              <strong>31° / 24°</strong>
+              <p>Sol</p>
+            </div>
+
+            <div class="forecast-item">
+              <h4>Soldi</h4>
+              <div class="symbol" aria-hidden="true">☁</div>
+              <strong>29° / 23°</strong>
+              <p>Nubes</p>
+            </div>
+
+            <div class="forecast-item">
+              <h4>Lundi</h4>
+              <div class="symbol" aria-hidden="true">☂</div>
+              <strong>27° / 23°</strong>
+              <p>Pluve</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CULTUR -->
+    <section id="cultur">
+      <div class="section-heading">
+        <h2>Cultur</h2>
+        <p>Arte, musica e tradisiones</p>
+      </div>
+
+      <div class="stories">
+        <article class="story">
+          <p class="kicker">Musica</p>
+          <h3>Un finisemana de musica a la riva de la mar</h3>
+          <p>La festival de desembre va reuni musicistes de tota partes de Gavári. La consertas va es libre per tota persones.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>La festival va comensa a 18 oras a saturdi en la plasa de Costa Mar. On va pote come, dansa e escuta musica local.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Arte</p>
+          <h3>La museo presenta la istoria de la isola</h3>
+          <p>Un esposi nova presenta mapas, fotos e ojetas de la vive en Gavári durante la sentenio pasada.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>La esposi va resta abrida asta la fini de marto.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Come</p>
+          <h3>La sabores de Vale Verde</h3>
+          <p>La familias de la vila va presenta sua platos tradisional a la mercado a esta soldi.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>On va pote proba pan fresca, fruta de la isola e platos de pex e ris.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIVE DIAL -->
+    <section id="vive-dial">
+      <div class="section-heading">
+        <h2>Vive dial</h2>
+        <p>La persones de Gavári</p>
+      </div>
+
+      <div class="stories">
+        <article class="story">
+          <p class="kicker">Persones</p>
+          <h3>Maria e sua boteca de pan</h3>
+          <p>A cada matina, a 5 oras, Maria abri sua boteca en Porto Sola. El labora ala de plu ca 20 anios.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>Maria dise ce la parte la plu bon de sua labora es la conversas con la persones ci veni per compra pan fresca.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Comunia</p>
+          <h3>Un jardin comun en Vale Verde</h3>
+          <p>La abitantes ia comensa un jardin en un campo sin usa. Los va planta flores e vejetales.</p>
+          <details>
+            <summary>Leje plu</summary>
+            <p>La jardin va es abrida a tota persones ci vole labora ala e aprende sur la plantas.</p>
+          </details>
+        </article>
+
+        <article class="story">
+          <p class="kicker">Avenis</p>
+          <h3>Cosas per fa a esta finisemana</h3>
+          <p>Saturdi: la puri de la plaja a 9 oras e la festival de musica a 18 oras. Soldi: la mercado de Vale Verde a 10 oras.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <a class="footer-logo" href="#inicio">Gavári</a>
+      <p class="footer-copy">Gavári es un isola imajinal. Tota la articles, persones, resultas de sporte e datos de clima en esta jornal es inventada. Esta es un projeta creativa en Elefen.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
+
